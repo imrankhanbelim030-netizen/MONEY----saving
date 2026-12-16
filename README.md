@@ -1,4 +1,4 @@
-# MoneyWise – Pocket Money and Savings Tracker (IAIB 2026)
+# MoneyWise – Pocket Money and Savings Tracker
 
 ## Overview
 **MoneyWise** is a responsive, client-side personal finance web application designed for students to manage pocket money, track daily spending across categories, and achieve savings goals with live daily guidance.
